@@ -1,0 +1,13 @@
+crd:
+  enabled: true
+
+clusterWide: false
+
+manager:
+  # Images are public so the chart's default pull secret is not needed.
+  imagePullSecrets: []
+
+federation:
+  services:
+    federation:
+      nodePort: 30081
