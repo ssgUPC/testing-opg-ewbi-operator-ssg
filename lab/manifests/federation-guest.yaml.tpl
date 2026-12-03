@@ -3,6 +3,8 @@ kind: Federation
 metadata:
   name: "fed-${FED_ID}"
   namespace: guest
+  labels:
+    opg.ewbi.katalis.com/id: "fed-${FED_UUID}"
 spec:
   federationData:
     relationType: GUEST

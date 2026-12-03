@@ -50,6 +50,11 @@ if ! command -v envsubst >/dev/null 2>&1; then
   exit 1
 fi
 
+if ! command -v uuidgen >/dev/null 2>&1; then
+  echo "uuidgen is not on PATH." >&2
+  exit 1
+fi
+
 evidence_dir="${HOME}/evidence"
 mkdir -p "${evidence_dir}"
 chmod 700 "${evidence_dir}"
@@ -58,6 +63,12 @@ export FED_ID="${fed_id}"
 INITIAL_DATE="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
 export INITIAL_DATE
 export HOST_IP GUEST_IP HOST_NODEPORT GUEST_NODEPORT
+
+country="DE"
+# The operator derives this label itself; presetting it avoids a metadata patch
+# that makes it send the create request twice.
+FED_UUID="$(uuidgen --sha1 --namespace 00000000-0000-0000-0000-000000000000 --name "${fed_id}${country}")"
+export FED_UUID
 
 if kubectl get federation "${federation_name}" -n "${namespace}" >/dev/null 2>&1; then
   state="$(kubectl get federation "${federation_name}" -n "${namespace}" \
@@ -71,7 +82,7 @@ fi
 
 umask 077
 # shellcheck disable=SC2016
-envsubst '${FED_ID} ${INITIAL_DATE} ${HOST_IP} ${HOST_NODEPORT} ${GUEST_IP} ${GUEST_NODEPORT}' \
+envsubst '${FED_ID} ${FED_UUID} ${INITIAL_DATE} ${HOST_IP} ${HOST_NODEPORT} ${GUEST_IP} ${GUEST_NODEPORT}' \
   <"${template}" >"${manifest}"
 
 kubectl apply --dry-run=server -f "${manifest}"
@@ -92,7 +103,13 @@ while (( SECONDS < deadline )); do
     last_fcid="${fcid}"
   fi
 
-  if [[ -n "${fcid}" ]]; then
+  if [[ "${state}" == "FAILED" ]]; then
+    echo "Federation ${federation_name} entered state FAILED" >&2
+    kubectl logs -n "${namespace}" -l control-plane=controller-manager --tail=40 >&2 || true
+    exit 1
+  fi
+
+  if [[ "${state}" == "AVAILABLE" && -n "${fcid}" ]]; then
     exit 0
   fi
 
