@@ -1,0 +1,24 @@
+[
+  {
+    "name": "fed-labtrial1",
+    "labels": {
+      "opg.ewbi.katalis.com/id": "fed-441d70a0-ac15-5c1a-b049-92f6d902e6d8"
+    },
+    "role": "GUEST",
+    "status": {
+      "federationContextId": "a3f21bb2-541e-5741-a58f-91d0706f2805",
+      "state": "AVAILABLE"
+    }
+  },
+  {
+    "name": "fed-labtrial2",
+    "labels": {
+      "opg.ewbi.katalis.com/id": "fed-361505ce-1e46-5c85-ab1f-20e3dd954b8a"
+    },
+    "role": "GUEST",
+    "status": {
+      "federationContextId": "c3359286-bae0-57af-94f2-0d883b6cd66e",
+      "state": "AVAILABLE"
+    }
+  }
+]

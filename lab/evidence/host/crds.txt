@@ -1,0 +1,7 @@
+applicationdeployments.opg.ewbi.katalis.com
+applicationonboardings.opg.ewbi.katalis.com
+artefacts.opg.ewbi.katalis.com
+availabilityzones.opg.ewbi.katalis.com
+consumptionmonitorings.opg.ewbi.katalis.com
+federations.opg.ewbi.katalis.com
+images.opg.ewbi.katalis.com

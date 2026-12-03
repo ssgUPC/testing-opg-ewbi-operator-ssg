@@ -1,0 +1,27 @@
+2026-12-03T02:43:12.218073534Z echo: http: panic serving 10.42.0.1:4913: runtime error: invalid memory address or nil pointer dereference
+2026-12-03T02:43:12.218109517Z goroutine 84 [running]:
+2026-12-03T02:43:12.218114378Z net/http.(*conn).serve.func1()
+2026-12-03T02:43:12.218117665Z 	/usr/local/go/src/net/http/server.go:1917 +0xbd
+2026-12-03T02:43:12.218121073Z panic({0x18f1aa0?, 0x2c9c4d0?})
+2026-12-03T02:43:12.218124091Z 	/usr/local/go/src/runtime/panic.go:860 +0x13a
+2026-12-03T02:43:12.218127235Z github.com/neonephos-katalis/opg-ewbi-operator/pkg/metastore.(*k8sClient).GetFederation(0x1c9e308?, {0x1c833a8?, 0x1b90ba3e0050?}, {0x1b90b9b0a305?, 0x184aea0?})
+2026-12-03T02:43:12.218130573Z 	/workspace/pkg/metastore/federation.go:106 +0x307
+2026-12-03T02:43:12.218133868Z github.com/neonephos-katalis/opg-ewbi-operator/pkg/handler.(*handler).GetFederationDetails(0x1b90ba37c2d0, {0x1c9e308, 0x1b90ba4041e0}, {0x1b90b9b0a305, 0x24})
+2026-12-03T02:43:12.218136692Z 	/workspace/pkg/handler/server.go:390 +0x79
+2026-12-03T02:43:12.218139492Z github.com/neonephos-katalis/opg-ewbi-operator/api/ewbi/server.(*ServerInterfaceWrapper).GetFederationDetails(0x1b90ba156430, {0x1c9e308, 0x1b90ba4041e0})
+2026-12-03T02:43:12.218142480Z 	/workspace/api/ewbi/server/server.gen.go:2100 +0x155
+2026-12-03T02:43:12.218145603Z github.com/labstack/echo/v4.(*Echo).add.func1({0x1c9e308, 0x1b90ba4041e0})
+--
+2026-12-03T02:43:43.642840313Z echo: http: panic serving 10.42.0.1:1550: runtime error: invalid memory address or nil pointer dereference
+2026-12-03T02:43:43.642878439Z goroutine 94 [running]:
+2026-12-03T02:43:43.642882558Z net/http.(*conn).serve.func1()
+2026-12-03T02:43:43.642885689Z 	/usr/local/go/src/net/http/server.go:1917 +0xbd
+2026-12-03T02:43:43.642888285Z panic({0x18f1aa0?, 0x2c9c4d0?})
+2026-12-03T02:43:43.642890795Z 	/usr/local/go/src/runtime/panic.go:860 +0x13a
+2026-12-03T02:43:43.642893627Z github.com/neonephos-katalis/opg-ewbi-operator/pkg/metastore.(*k8sClient).GetFederation(0x1c9e308?, {0x1c833a8?, 0x1b90ba3e07d0?}, {0x1b90b9cd7205?, 0x184aea0?})
+2026-12-03T02:43:43.642896622Z 	/workspace/pkg/metastore/federation.go:106 +0x307
+2026-12-03T02:43:43.642900098Z github.com/neonephos-katalis/opg-ewbi-operator/pkg/handler.(*handler).GetFederationDetails(0x1b90ba37c2d0, {0x1c9e308, 0x1b90ba405360}, {0x1b90b9cd7205, 0x24})
+2026-12-03T02:43:43.642902810Z 	/workspace/pkg/handler/server.go:390 +0x79
+2026-12-03T02:43:43.642905475Z github.com/neonephos-katalis/opg-ewbi-operator/api/ewbi/server.(*ServerInterfaceWrapper).GetFederationDetails(0x1b90ba156430, {0x1c9e308, 0x1b90ba405360})
+2026-12-03T02:43:43.642907876Z 	/workspace/api/ewbi/server/server.gen.go:2100 +0x155
+2026-12-03T02:43:43.642910957Z github.com/labstack/echo/v4.(*Echo).add.func1({0x1c9e308, 0x1b90ba405360})

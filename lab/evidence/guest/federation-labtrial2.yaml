@@ -1,0 +1,20 @@
+apiVersion: opg.ewbi.katalis.com/v1beta1
+kind: Federation
+metadata:
+  name: "fed-labtrial2"
+  namespace: guest
+  labels:
+    opg.ewbi.katalis.com/id: "fed-361505ce-1e46-5c85-ab1f-20e3dd954b8a"
+spec:
+  federationData:
+    relationType: GUEST
+    technologyType: REST
+    origOPFederationId: "labtrial2"
+    origOPCountryCode: "DE"
+    initialDate: "2026-12-03T02:37:18Z"
+    # Public sample values from upstream config/samples/rest/federation.yaml.
+    clientId: 4acde22c-d245-480d-b01e-24e38e01806d
+    clientSecret: <redacted>
+    restOptions:
+      tokenUrl: "http://10.7.224.12:30080"
+      partnerStatusLink: "http://10.7.224.11:30081"

@@ -1,0 +1,71 @@
+2026-12-03T02:20:31.103610876Z INFO	>>>>> [SETUP]	Starting manager	{"namespace": "guest"}
+2026-12-03T02:20:31.103910721Z INFO	starting server	{"name": "health probe", "addr": "[::]:8081"}
+2026-12-03T02:20:31.205343119Z I1203 02:20:31.205018       1 leaderelection.go:257] attempting to acquire leader lease guest/7e554ad8.katalis.com...
+2026-12-03T02:20:31.209910334Z I1203 02:20:31.209804       1 leaderelection.go:271] successfully acquired lease guest/7e554ad8.katalis.com
+2026-12-03T02:20:31.210016561Z DEBUG	events	katalis-fm-controller-manager-5b68bc7888-qrkmf_9f2dfcea-6340-4762-b796-f8ee58e1e8e3 became leader	{"type": "Normal", "object": {"kind":"Lease","namespace":"guest","name":"7e554ad8.katalis.com","uid":"3dd72b9d-5ac3-4a36-8ba6-d7e2b1ca850a","apiVersion":"coordination.k8s.io/v1","resourceVersion":"1061"}, "reason": "LeaderElection"}
+2026-12-03T02:20:31.210256361Z INFO	Starting EventSource	{"controller": "federation", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Federation", "source": "kind source: *v1beta1.Federation"}
+2026-12-03T02:20:31.210269467Z INFO	Starting EventSource	{"controller": "federation", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Federation", "source": "channel source: 0x235ac64e0380"}
+2026-12-03T02:20:31.210272416Z INFO	Starting Controller	{"controller": "federation", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Federation"}
+2026-12-03T02:20:31.210279076Z INFO	Starting EventSource	{"controller": "image", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Image", "source": "kind source: *v1beta1.Image"}
+2026-12-03T02:20:31.210281100Z INFO	Starting EventSource	{"controller": "image", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Image", "source": "channel source: 0x235ac64e0700"}
+2026-12-03T02:20:31.210283103Z INFO	Starting Controller	{"controller": "image", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Image"}
+2026-12-03T02:20:31.211292670Z INFO	Starting workers	{"controller": "federation", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Federation", "worker count": 1}
+2026-12-03T02:20:31.211303617Z INFO	Starting EventSource	{"controller": "availabilityzone", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "AvailabilityZone", "source": "kind source: *v1beta1.AvailabilityZone"}
+2026-12-03T02:20:31.211308038Z INFO	Starting EventSource	{"controller": "availabilityzone", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "AvailabilityZone", "source": "channel source: 0x235ac64e0540"}
+2026-12-03T02:20:31.211310288Z INFO	Starting Controller	{"controller": "availabilityzone", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "AvailabilityZone"}
+2026-12-03T02:20:31.211312496Z INFO	Starting EventSource	{"controller": "applicationonboarding", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ApplicationOnboarding", "source": "kind source: *v1beta1.ApplicationOnboarding"}
+2026-12-03T02:20:31.211314547Z INFO	Starting EventSource	{"controller": "applicationonboarding", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ApplicationOnboarding", "source": "channel source: 0x235ac64e0a80"}
+2026-12-03T02:20:31.211316867Z INFO	Starting Controller	{"controller": "applicationonboarding", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ApplicationOnboarding"}
+2026-12-03T02:20:31.211319514Z INFO	Starting EventSource	{"controller": "artefact", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Artefact", "source": "kind source: *v1beta1.Artefact"}
+2026-12-03T02:20:31.211321713Z INFO	Starting EventSource	{"controller": "artefact", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Artefact", "source": "channel source: 0x235ac64e08c0"}
+2026-12-03T02:20:31.211323975Z INFO	Starting Controller	{"controller": "artefact", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Artefact"}
+2026-12-03T02:20:31.211358858Z INFO	Starting EventSource	{"controller": "consumptionmonitoring", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ConsumptionMonitoring", "source": "kind source: *v1beta1.ConsumptionMonitoring"}
+2026-12-03T02:20:31.211361163Z INFO	Starting EventSource	{"controller": "consumptionmonitoring", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ConsumptionMonitoring", "source": "channel source: 0x235ac64e0e00"}
+2026-12-03T02:20:31.211363168Z INFO	Starting Controller	{"controller": "consumptionmonitoring", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ConsumptionMonitoring"}
+2026-12-03T02:20:31.211365076Z INFO	Starting EventSource	{"controller": "applicationdeployment", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ApplicationDeployment", "source": "kind source: *v1beta1.ApplicationDeployment"}
+2026-12-03T02:20:31.211367076Z INFO	Starting EventSource	{"controller": "applicationdeployment", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ApplicationDeployment", "source": "channel source: 0x235ac64e0c40"}
+2026-12-03T02:20:31.211369041Z INFO	Starting Controller	{"controller": "applicationdeployment", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ApplicationDeployment"}
+2026-12-03T02:20:31.310847621Z INFO	Starting workers	{"controller": "image", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Image", "worker count": 1}
+2026-12-03T02:20:31.310921660Z INFO	Starting workers	{"controller": "availabilityzone", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "AvailabilityZone", "worker count": 1}
+2026-12-03T02:20:31.311854315Z INFO	Starting workers	{"controller": "consumptionmonitoring", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ConsumptionMonitoring", "worker count": 1}
+2026-12-03T02:20:31.311862109Z INFO	Starting workers	{"controller": "applicationonboarding", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ApplicationOnboarding", "worker count": 1}
+2026-12-03T02:20:31.311864374Z INFO	Starting workers	{"controller": "applicationdeployment", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "ApplicationDeployment", "worker count": 1}
+2026-12-03T02:20:31.312123449Z INFO	Starting workers	{"controller": "artefact", "controllerGroup": "opg.ewbi.katalis.com", "controllerKind": "Artefact", "worker count": 1}
+2026-12-03T02:30:22.323527442Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.323596856Z INFO	>>> [Federation] Added finalizer to Federation	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.332880376Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.332894340Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.332897785Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.333083370Z INFO	>>> [Federation] Using OPG API to create federation	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.345353900Z INFO	>>> [Federation][REST] 200 (Create) - Federation meta-info request accepted.	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.355843229Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.355856799Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.355860667Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.355863827Z INFO	>>> [Federation] Using OPG API to create federation	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.360503221Z INFO	>>> [Federation] Response with error	{"error": 409, "details": {"detail":"Failed to create federation (ID: ): already exists"}}
+2026-12-03T02:30:22.365120630Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.365130617Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.365133015Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.365138515Z INFO	>>> [Federation][POLICY] Updating FederationContextId policy.	{"name": "fed-labtrial1", "namespace": "guest", "role": "GUEST", "policyName": "opg-ewbi-fedguest-validation-policy"}
+2026-12-03T02:30:22.374832416Z INFO	>>> [Federation][Policy] SUCCESSFULLY	{"policyName": "opg-ewbi-fedguest-validation-policy", "validIDsCount": 1, "actionPerformed": "add"}
+2026-12-03T02:30:22.385068305Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.385086527Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.385090826Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.385094004Z INFO	>>> [Federation][REST] Received UPDATEs via CALLBACK OPERATION with OPG EWBI API.	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.385097343Z INFO	>>> [Federation] Current state	{"name": "fed-labtrial1", "namespace": "guest", "state": "FAILED"}
+2026-12-03T02:30:22.388769977Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:30:22.388780900Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+2026-12-03T02:37:18.734815159Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.734838983Z INFO	>>> [Federation] Added finalizer to Federation	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.742553169Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.742995600Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.743008166Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.743011120Z INFO	>>> [Federation] Using OPG API to create federation	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.755098019Z INFO	>>> [Federation][REST] 200 (Create) - Federation meta-info request accepted.	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.757606768Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.757618432Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.758448083Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.758463632Z INFO	>>> [Federation][POLICY] Updating FederationContextId policy.	{"name": "fed-labtrial2", "namespace": "guest", "role": "GUEST", "policyName": "opg-ewbi-fedguest-validation-policy"}
+2026-12-03T02:37:18.767125561Z INFO	>>> [Federation][Policy] SUCCESSFULLY	{"policyName": "opg-ewbi-fedguest-validation-policy", "validIDsCount": 2, "actionPerformed": "add"}
+2026-12-03T02:37:18.773559795Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-03T02:37:18.773574163Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial2", "namespace": "guest"}

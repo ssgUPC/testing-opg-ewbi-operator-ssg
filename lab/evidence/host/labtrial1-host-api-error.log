@@ -1,0 +1,1 @@
+time="2026-12-03T02:30:22Z" level=error msg="Failed to create federation (ID: )" error="federations.opg.ewbi.katalis.com \"fed-441d70a0-ac15-5c1a-b049-92f6d902e6d8\" already exists"

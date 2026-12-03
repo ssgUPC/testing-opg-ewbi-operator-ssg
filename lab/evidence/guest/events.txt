@@ -1,0 +1,21 @@
+LAST SEEN   TYPE     REASON              OBJECT                                                MESSAGE
+26m         Normal   Scheduled           pod/katalis-fm-controller-manager-5b68bc7888-qrkmf    Successfully assigned guest/katalis-fm-controller-manager-5b68bc7888-qrkmf to fm-guest
+22m         Normal   Scheduled           pod/probe-1796264709                                  Successfully assigned guest/probe-1796264709 to fm-guest
+26m         Normal   Scheduled           pod/katalis-fm-fm-api-65dbbc4b5f-jxw7x                Successfully assigned guest/katalis-fm-fm-api-65dbbc4b5f-jxw7x to fm-guest
+26m         Normal   ScalingReplicaSet   deployment/katalis-fm-controller-manager              Scaled up replica set katalis-fm-controller-manager-5b68bc7888 from 0 to 1
+26m         Normal   ScalingReplicaSet   deployment/katalis-fm-fm-api                          Scaled up replica set katalis-fm-fm-api-65dbbc4b5f from 0 to 1
+26m         Normal   SuccessfulCreate    replicaset/katalis-fm-fm-api-65dbbc4b5f               Created pod: katalis-fm-fm-api-65dbbc4b5f-jxw7x
+26m         Normal   SuccessfulCreate    replicaset/katalis-fm-controller-manager-5b68bc7888   Created pod: katalis-fm-controller-manager-5b68bc7888-qrkmf
+26m         Normal   Pulled              pod/katalis-fm-fm-api-65dbbc4b5f-jxw7x                Successfully pulled image "ghcr.io/neonephos-katalis/katalis/fm-api:v1.1.0" in 434ms (434ms including waiting). Image size: 28274523 bytes.
+26m         Normal   Pulling             pod/katalis-fm-fm-api-65dbbc4b5f-jxw7x                Pulling image "ghcr.io/neonephos-katalis/katalis/fm-api:v1.1.0"
+26m         Normal   Created             pod/katalis-fm-fm-api-65dbbc4b5f-jxw7x                Container created
+26m         Normal   Started             pod/katalis-fm-fm-api-65dbbc4b5f-jxw7x                Container started
+26m         Normal   Created             pod/katalis-fm-controller-manager-5b68bc7888-qrkmf    Container created
+26m         Normal   Pulled              pod/katalis-fm-controller-manager-5b68bc7888-qrkmf    Successfully pulled image "ghcr.io/neonephos-katalis/katalis/fm-operator:v1.1.0" in 420ms (420ms including waiting). Image size: 35174368 bytes.
+26m         Normal   Pulling             pod/katalis-fm-controller-manager-5b68bc7888-qrkmf    Pulling image "ghcr.io/neonephos-katalis/katalis/fm-operator:v1.1.0"
+26m         Normal   Started             pod/katalis-fm-controller-manager-5b68bc7888-qrkmf    Container started
+26m         Normal   LeaderElection      lease/7e554ad8.katalis.com                            katalis-fm-controller-manager-5b68bc7888-qrkmf_9f2dfcea-6340-4762-b796-f8ee58e1e8e3 became leader
+22m         Normal   Pulling             pod/probe-1796264709                                  Pulling image "curlimages/curl:8.10.1"
+22m         Normal   Pulled              pod/probe-1796264709                                  Successfully pulled image "curlimages/curl:8.10.1" in 2.951s (2.951s including waiting). Image size: 9414401 bytes.
+22m         Normal   Created             pod/probe-1796264709                                  Container created
+22m         Normal   Started             pod/probe-1796264709                                  Container started

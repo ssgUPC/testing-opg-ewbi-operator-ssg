@@ -1,0 +1,8 @@
+# pods -n guest
+NAME                                             READY   STATUS    RESTARTS   AGE   IP          NODE       NOMINATED NODE   READINESS GATES
+katalis-fm-controller-manager-5b68bc7888-qrkmf   1/1     Running   0          26m   10.42.0.7   fm-guest   <none>           <none>
+katalis-fm-fm-api-65dbbc4b5f-jxw7x               1/1     Running   0          26m   10.42.0.6   fm-guest   <none>           <none>
+
+# services -n guest
+NAME             TYPE       CLUSTER-IP    EXTERNAL-IP   PORT(S)          AGE   SELECTOR
+katalis-fm-api   NodePort   10.43.85.14   <none>        8080:30081/TCP   26m   control-plane=katalis-fm-api

@@ -1,0 +1,6 @@
+NAME              STATUS   AGE
+default           Active   42m
+guest             Active   26m
+kube-node-lease   Active   42m
+kube-public       Active   42m
+kube-system       Active   42m

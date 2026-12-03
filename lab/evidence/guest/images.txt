@@ -1,0 +1,3 @@
+IMAGE                                           TAG                     DIGEST              IMAGE ID            SIZE
+ghcr.io/neonephos-katalis/katalis/fm-api        v1.1.0                  6cc494d3aa322       52fecb9bb68aa       28.3MB
+ghcr.io/neonephos-katalis/katalis/fm-operator   v1.1.0                  6a4469884748d       f77fbb6ae2640       35.2MB

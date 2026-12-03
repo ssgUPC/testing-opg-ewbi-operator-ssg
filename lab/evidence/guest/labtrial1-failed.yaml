@@ -1,0 +1,30 @@
+apiVersion: opg.ewbi.katalis.com/v1beta1
+kind: Federation
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+    opg.ewbi.katalis.com/federation-policy: set
+  creationTimestamp: "2026-12-03T02:30:22Z"
+  finalizers:
+  - katalis.com/federation.opg.ewbi.finalizer
+  generation: 1
+  labels:
+    opg.ewbi.katalis.com/id: fed-441d70a0-ac15-5c1a-b049-92f6d902e6d8
+  name: fed-labtrial1
+  namespace: guest
+  resourceVersion: "1622"
+  uid: 710b314e-3490-4b11-adbc-73a0001cf934
+spec:
+  federationData:
+    clientId: 4acde22c-d245-480d-b01e-24e38e01806d
+    initialDate: "2026-12-03T02:30:21Z"
+    origOPCountryCode: DE
+    origOPFederationId: labtrial1
+    relationType: GUEST
+    restOptions:
+      partnerStatusLink: http://10.7.224.11:30081
+      tokenUrl: http://10.7.224.12:30080
+    technologyType: REST
+status:
+  federationContextId: a3f21bb2-541e-5741-a58f-91d0706f2805
+  state: FAILED

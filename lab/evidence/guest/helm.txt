@@ -1,0 +1,2 @@
+NAME      	NAMESPACE	REVISION	UPDATED                               	STATUS  	CHART                  	APP VERSION
+federation	guest    	1       	2026-12-03 02:20:29.04468354 +0000 UTC	deployed	opg-ewbi-operator-1.1.0	1.1.0

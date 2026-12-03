@@ -1,0 +1,22 @@
+INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] Added finalizer to Federation	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] Using OPG API to create federation	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation][REST] 200 (Create) - Federation meta-info request accepted.	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] Using OPG API to create federation	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation][POLICY] Updating FederationContextId policy.	{"name": "fed-labtrial1", "namespace": "guest", "role": "GUEST", "policyName": "opg-ewbi-fedguest-validation-policy"}
+INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation][REST] Received UPDATEs via CALLBACK OPERATION with OPG EWBI API.	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] Current state	{"name": "fed-labtrial1", "namespace": "guest", "state": "FAILED"}
+INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial1", "namespace": "guest"}
+INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial1", "namespace": "guest"}
