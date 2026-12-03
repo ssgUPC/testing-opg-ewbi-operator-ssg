@@ -103,3 +103,4 @@ fi
 
 k3s --version >"${evidence_dir}/k3s-version.txt" 2>&1
 kubectl get nodes -o wide >"${evidence_dir}/nodes.txt"
+
