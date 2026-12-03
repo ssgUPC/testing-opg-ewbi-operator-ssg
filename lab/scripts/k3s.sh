@@ -75,6 +75,18 @@ fi
 sudo -n install -m 600 -o "$(id -u)" -g "$(id -g)" \
   /etc/rancher/k3s/k3s.yaml "${kube_dir}/config"
 
+bashrc="${HOME}/.bashrc"
+kubeconfig_line="export KUBECONFIG=\"\$HOME/.kube/config\""
+if [[ "$(head -n1 "${bashrc}" 2>/dev/null)" != "${kubeconfig_line}" ]]; then
+  bashrc_tmp="$(mktemp "${bashrc}.XXXXXX")"
+  {
+    printf '%s\n' "${kubeconfig_line}"
+    grep -Fxv "${kubeconfig_line}" "${bashrc}" 2>/dev/null || true
+  } >"${bashrc_tmp}"
+  chmod 644 "${bashrc_tmp}"
+  mv "${bashrc_tmp}" "${bashrc}"
+fi
+
 export KUBECONFIG="${kube_dir}/config"
 
 deadline=$((SECONDS + 180))
@@ -103,4 +115,3 @@ fi
 
 k3s --version >"${evidence_dir}/k3s-version.txt" 2>&1
 kubectl get nodes -o wide >"${evidence_dir}/nodes.txt"
-
