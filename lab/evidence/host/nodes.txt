@@ -1,2 +1,2 @@
 NAME      STATUS   ROLES           AGE   VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION              CONTAINER-RUNTIME
-fm-host   Ready    control-plane   46m   v1.37.2+k3s1   10.7.224.12   <none>        Ubuntu 24.04.5 LTS   6.8.0-100-generic (amd64)   containerd://2.3.7-k3s1
+fm-host   Ready    control-plane   29h   v1.37.2+k3s1   10.7.224.12   <none>        Ubuntu 24.04.5 LTS   6.8.0-100-generic (amd64)   containerd://2.3.7-k3s1

@@ -61,3 +61,18 @@
 2026-12-03T02:37:18.764801191Z INFO	>>> [Federation][Policy] SUCCESSFULLY	{"policyName": "opg-ewbi-fedhost-validation-policy", "validIDsCount": 2, "actionPerformed": "add"}
 2026-12-03T02:37:18.770917507Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-361505ce-1e46-5c85-ab1f-20e3dd954b8a", "namespace": "host"}
 2026-12-03T02:37:18.770928109Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-361505ce-1e46-5c85-ab1f-20e3dd954b8a", "namespace": "host"}
+2026-12-04T07:46:19.743564955Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.743592174Z INFO	>>> [Federation] Added finalizer to Federation	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.750837451Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.750849893Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.751167084Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.758018369Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.758030620Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.758069407Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.761617678Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.761627802Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.761629838Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.761632145Z INFO	>>> [Federation][POLICY] Updating FederationContextId policy.	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host", "role": "HOST", "policyName": "opg-ewbi-fedhost-validation-policy"}
+2026-12-04T07:46:19.767285712Z INFO	>>> [Federation][Policy] SUCCESSFULLY	{"policyName": "opg-ewbi-fedhost-validation-policy", "validIDsCount": 3, "actionPerformed": "add"}
+2026-12-04T07:46:19.775523102Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}
+2026-12-04T07:46:19.775535482Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-03246713-cc1b-55db-a580-396a26a091b3", "namespace": "host"}

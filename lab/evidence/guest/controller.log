@@ -69,3 +69,17 @@
 2026-12-03T02:37:18.767125561Z INFO	>>> [Federation][Policy] SUCCESSFULLY	{"policyName": "opg-ewbi-fedguest-validation-policy", "validIDsCount": 2, "actionPerformed": "add"}
 2026-12-03T02:37:18.773559795Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labtrial2", "namespace": "guest"}
 2026-12-03T02:37:18.773574163Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labtrial2", "namespace": "guest"}
+2026-12-04T07:46:19.724645297Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.724689380Z INFO	>>> [Federation] Added finalizer to Federation	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.733575789Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.733592898Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.733680968Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.733730355Z INFO	>>> [Federation] Using OPG API to create federation	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.742969461Z INFO	>>> [Federation][REST] 200 (Create) - Federation meta-info request accepted.	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.747372004Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.747481784Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.749048737Z INFO	>>> [Federation] Starting RECONCILE FUNCTION	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.749069511Z INFO	>>> [Federation][POLICY] Updating FederationContextId policy.	{"name": "fed-labguest1", "namespace": "guest", "role": "GUEST", "policyName": "opg-ewbi-fedguest-validation-policy"}
+2026-12-04T07:46:19.756291721Z INFO	>>> [Federation][Policy] SUCCESSFULLY	{"policyName": "opg-ewbi-fedguest-validation-policy", "validIDsCount": 3, "actionPerformed": "add"}
+2026-12-04T07:46:19.765622060Z INFO	>>> [Federation] SUCCESSFULLY Reconciled.	{"name": "fed-labguest1", "namespace": "guest"}
+2026-12-04T07:46:19.766107081Z INFO	>>> [Federation] End RECONCILE FUNCTION	{"name": "fed-labguest1", "namespace": "guest"}

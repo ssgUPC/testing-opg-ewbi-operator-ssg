@@ -1,5 +1,16 @@
 [
   {
+    "name": "fed-labguest1",
+    "labels": {
+      "opg.ewbi.katalis.com/id": "fed-03246713-cc1b-55db-a580-396a26a091b3"
+    },
+    "role": "GUEST",
+    "status": {
+      "federationContextId": "0fd90d28-4b03-5c20-83a8-533ba56b84d2",
+      "state": "AVAILABLE"
+    }
+  },
+  {
     "name": "fed-labtrial1",
     "labels": {
       "opg.ewbi.katalis.com/id": "fed-441d70a0-ac15-5c1a-b049-92f6d902e6d8"

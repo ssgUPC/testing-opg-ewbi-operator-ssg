@@ -1,11 +1,11 @@
 # ValidatingAdmissionPolicy
 NAME                                          VALIDATIONS   PARAMKIND   AGE
-opg-ewbi-fedhost-validation-policy            1             <unset>     16m
-opg-ewbi-host-delete-protection-policy-host   1             <unset>     27m
-safe-upgrades.gateway.networking.k8s.io       2             <unset>     45m
+opg-ewbi-fedhost-validation-policy            1             <unset>     29h
+opg-ewbi-host-delete-protection-policy-host   1             <unset>     29h
+safe-upgrades.gateway.networking.k8s.io       2             <unset>     29h
 
 # ValidatingAdmissionPolicyBinding
 NAME                                                  POLICYNAME                                    PARAMREF   AGE
-opg-ewbi-fedhost-validation-policy-binding            opg-ewbi-fedhost-validation-policy            <unset>    16m
-opg-ewbi-host-delete-protection-policy-host-binding   opg-ewbi-host-delete-protection-policy-host   <unset>    27m
-safe-upgrades.gateway.networking.k8s.io               safe-upgrades.gateway.networking.k8s.io       <unset>    45m
+opg-ewbi-fedhost-validation-policy-binding            opg-ewbi-fedhost-validation-policy            <unset>    29h
+opg-ewbi-host-delete-protection-policy-host-binding   opg-ewbi-host-delete-protection-policy-host   <unset>    29h
+safe-upgrades.gateway.networking.k8s.io               safe-upgrades.gateway.networking.k8s.io       <unset>    29h

@@ -1,5 +1,18 @@
 [
   {
+    "name": "fed-03246713-cc1b-55db-a580-396a26a091b3",
+    "labels": {
+      "opg.ewbi.katalis.com/id": "fed-03246713-cc1b-55db-a580-396a26a091b3"
+    },
+    "role": "HOST",
+    "status": {
+      "federationContextId": "0fd90d28-4b03-5c20-83a8-533ba56b84d2",
+      "federationExpiryDate": "2026-12-05T07:46:19Z",
+      "federationRenewalDate": "2026-12-05T06:46:19Z",
+      "state": "AVAILABLE"
+    }
+  },
+  {
     "name": "fed-361505ce-1e46-5c85-ab1f-20e3dd954b8a",
     "labels": {
       "opg.ewbi.katalis.com/id": "fed-361505ce-1e46-5c85-ab1f-20e3dd954b8a"

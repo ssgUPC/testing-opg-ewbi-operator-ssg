@@ -1,3 +1,4 @@
 NAME            ROLE    STATE       CONTEXT_ID                             EXPIRY
+fed-labguest1   GUEST   AVAILABLE   0fd90d28-4b03-5c20-83a8-533ba56b84d2   <none>
 fed-labtrial1   GUEST   AVAILABLE   a3f21bb2-541e-5741-a58f-91d0706f2805   <none>
 fed-labtrial2   GUEST   AVAILABLE   c3359286-bae0-57af-94f2-0d883b6cd66e   <none>

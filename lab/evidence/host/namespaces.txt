@@ -1,6 +1,6 @@
 NAME              STATUS   AGE
-default           Active   46m
-host              Active   27m
-kube-node-lease   Active   46m
-kube-public       Active   46m
-kube-system       Active   46m
+default           Active   29h
+host              Active   29h
+kube-node-lease   Active   29h
+kube-public       Active   29h
+kube-system       Active   29h
